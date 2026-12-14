@@ -4,7 +4,7 @@ aliases: [SAP architecture, ABAP architecture, work processes, dispatcher, ICM, 
 ---
 # SAP System Architecture
 
-**Previous:** [[What is SAP]] · **Next:** [[Clients, Tables and Data]]
+**Previous:** [What is SAP](What%20is%20SAP.md) · **Next:** [Clients, Tables and Data](Clients%2C%20Tables%20and%20Data.md)
 
 An SAP ABAP system is a **three-tier client/server architecture**: presentation, application, database. This note covers each tier, the components inside the application tier, and how a request travels through them.
 
@@ -140,20 +140,24 @@ Calling system → **Gateway** → dispatcher → dialog work process, which run
 | `80NN` / `443NN` | ICM HTTP / HTTPS (common defaults, configurable) |
 | `5NN13` / `5NN14` | SAP start service (`sapstartsrv`), HTTP / HTTPS |
 
-> [!warning] Security relevance
+> [!WARNING]
+> **Security relevance**
+>
 > Each of these ports is an attack surface. The ones most often found misconfigured:
 > - **Gateway (33NN)**: access controlled by `reginfo` and `secinfo` ACL files. Weak ACLs allow an attacker to register or start programs and execute OS commands.
 > - **Message server (36NN, 39NN, 81NN)**: the internal port (39NN) must not be reachable from user networks; access is restricted with the ACL file set by `ms/acl_info`.
 > - **SAP start service (5NN13)**: exposes SOAP management functions; protected methods are set by `service/protectedwebmethods`.
-> See [[Security Hotspots]].
+> See [Security Hotspots](../03%20SAP%20Security%20Basics/Security%20Hotspots.md).
 
 ## 6. Database tier
 
 - **S/4HANA runs only on SAP HANA**, an in-memory, column-oriented database.
 - ECC and other older ABAP systems also run on Oracle, IBM DB2, Microsoft SQL Server or SAP MaxDB.
-- The ABAP Platform accesses the database through a single technical database user (the schema owner, e.g. `SAPHANADB` or `SAP<SID>`). End users never have database accounts; SAP application users exist only in SAP tables (see [[Users and User Types]]).
+- The ABAP Platform accesses the database through a single technical database user (the schema owner, e.g. `SAPHANADB` or `SAP<SID>`). End users never have database accounts; SAP application users exist only in SAP tables (see [Users and User Types](../03%20SAP%20Security%20Basics/Users%20and%20User%20Types.md)).
 
-> [!warning] Security relevance
+> [!WARNING]
+> **Security relevance**
+>
 > Direct database access bypasses all SAP authorization checks. HANA has its own users, roles and audit log that must be secured separately from the ABAP layer.
 
 ## 7. Summary
@@ -172,6 +176,6 @@ Calling system → **Gateway** → dispatcher → dialog work process, which run
 | SAP Web Dispatcher | Optional reverse proxy / HTTP load balancer in front of ICMs |
 
 ## Related
-- [[Communication and Interfaces]]
-- [[Profile Parameters]]
-- [[Security Hotspots]]
+- [Communication and Interfaces](Communication%20and%20Interfaces.md)
+- [Profile Parameters](Profile%20Parameters.md)
+- [Security Hotspots](../03%20SAP%20Security%20Basics/Security%20Hotspots.md)

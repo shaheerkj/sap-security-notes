@@ -4,7 +4,7 @@ aliases: [SAP hardening, SAP security assessment, SAP attack surface]
 ---
 # Security Hotspots
 
-**Previous:** [[Transaction Codes]] · **Next:** [[Logging and Monitoring]]
+**Previous:** [Transaction Codes](Transaction%20Codes.md) · **Next:** [Logging and Monitoring](Logging%20and%20Monitoring.md)
 
 The areas checked in almost every SAP security assessment, grouped by layer. Each row: what to check, how to check it, and the secure state.
 
@@ -12,7 +12,7 @@ The areas checked in almost every SAP security assessment, grouped by layer. Eac
 
 | Check | How | Secure state |
 |---|---|---|
-| Standard users | `RSUSR003` in every client | No default passwords; `SAP*` locked in all clients; client 066 removed. See [[Standard Users]] |
+| Standard users | `RSUSR003` in every client | No default passwords; `SAP*` locked in all clients; client 066 removed. See [Standard Users](Standard%20Users.md) |
 | `SAP*` fallback | `RZ11` → `login/no_automatic_user_sapstar` | `1` |
 | Password policy | `RZ11` `login/*`, `SECPOL` | Length, complexity, lockout per company policy |
 | Legacy password hashes | `login/password_downwards_compatibility` | `0`; old hashes removed |
@@ -25,7 +25,7 @@ The areas checked in almost every SAP security assessment, grouped by layer. Eac
 | Check | How | Secure state |
 |---|---|---|
 | `SAP_ALL` / `SAP_NEW` | `SUIM` → users by profile | Only emergency IDs |
-| Critical authorizations | `RSUSR002`, GRC rule set | Limited to named administrators. See [[Authorization Concept]] |
+| Critical authorizations | `RSUSR002`, GRC rule set | Limited to named administrators. See [Authorization Concept](Authorization%20Concept.md) |
 | Debug with replace | `S_DEVELOP` `OBJTYPE=DEBUG ACTVT=02` | Nobody in PRD (except firefighter) |
 | Table access | `S_TABU_DIS`/`S_TABU_NAM` with `*` | Nobody in PRD |
 | SoD conflicts | GRC Access Risk Analysis | Removed or mitigated |
@@ -40,7 +40,7 @@ The areas checked in almost every SAP security assessment, grouped by layer. Eac
 | Transport imports | `S_CTS_ADMI`, `S_TRANSPRT` | Basis only; changes approved |
 | Logging of changes | Table logging `rec/client`; `SCU3` | Enabled for critical tables |
 
-See [[Landscape and Transports]].
+See [Landscape and Transports](../01%20SAP%20Foundations/Landscape%20and%20Transports.md).
 
 ## 4. Interfaces and network
 
@@ -56,7 +56,7 @@ See [[Landscape and Transports]].
 | SAP start service | `service/protectedwebmethods` | `SDEFAULT` |
 | OS command execution | `SM69`, `S_LOG_COM` | Only required commands; restricted |
 
-See [[Communication and Interfaces]].
+See [Communication and Interfaces](../01%20SAP%20Foundations/Communication%20and%20Interfaces.md).
 
 ## 5. Patching
 
@@ -73,7 +73,7 @@ See [[Communication and Interfaces]].
 | Log forwarding | SIEM integration | Logs leave the system so admins cannot delete evidence |
 | Read Access Logging | `SRALMANAGER` | Configured for sensitive data where required |
 
-See [[Logging and Monitoring]].
+See [Logging and Monitoring](Logging%20and%20Monitoring.md).
 
 ## 7. Database and OS
 
@@ -89,6 +89,6 @@ See [[Logging and Monitoring]].
 - Check with the ABAP Test Cockpit (`ATC`) security checks (SAP Code Vulnerability Analyzer) or third-party scanners.
 
 ## Related
-- [[SAP Security Overview]]
-- [[Profile Parameters]]
-- [[Logging and Monitoring]]
+- [SAP Security Overview](SAP%20Security%20Overview.md)
+- [Profile Parameters](../01%20SAP%20Foundations/Profile%20Parameters.md)
+- [Logging and Monitoring](Logging%20and%20Monitoring.md)

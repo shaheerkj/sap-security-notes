@@ -4,11 +4,13 @@ aliases: [SecurityBridge platform, SAP threat detection tool]
 ---
 # SecurityBridge
 
-**Previous:** [[BTP Identity - XSUAA, IAS, IPS]] · **Next:** [[SOC and SIEM Engineering]]
+**Previous:** [BTP Identity - XSUAA, IAS, IPS](../04%20Identity%20and%20SSO/BTP%20Identity%20-%20XSUAA%2C%20IAS%2C%20IPS.md) · **Next:** [SOC and SIEM Engineering](SOC%20and%20SIEM%20Engineering.md)
 
-> [!info] Context
+> [!NOTE]
+> **Context**
+>
 > SecurityBridge is a third-party SAP security platform (ABAP add-on) for posture management, threat detection and SIEM forwarding. This research report evaluates it from a SOC perspective and against a BTP custom-application security playbook.
-> Prerequisites: [[System Architecture]], [[Logging and Monitoring]], [[SAP BTP Basics]], [[BTP Identity - XSUAA, IAS, IPS]].
+> Prerequisites: [System Architecture](../01%20SAP%20Foundations/System%20Architecture.md), [Logging and Monitoring](../03%20SAP%20Security%20Basics/Logging%20and%20Monitoring.md), [SAP BTP Basics](../01%20SAP%20Foundations/SAP%20BTP%20Basics.md), [BTP Identity - XSUAA, IAS, IPS](../04%20Identity%20and%20SSO/BTP%20Identity%20-%20XSUAA%2C%20IAS%2C%20IPS.md).
 >
 > **Key point:** SecurityBridge watches the SAP platform (ABAP systems, BTP audit logs, Cloud Connector), not the logic inside custom BTP applications.
 
@@ -423,6 +425,6 @@ For BTP specifically, the platform and the playbook meet at a single seam: the B
 - [Gartner Peer Insights: Onapsis vs SecurityBridge](https://www.gartner.com/reviews/market/sap-security-software/compare/product/onapsis-platform-vs-securitybridge-platform) (not opened)
 
 ## Related
-- [[Logging and Monitoring]]
-- [[SOC and SIEM Engineering]]
-- [[Security Hotspots]]
+- [Logging and Monitoring](../03%20SAP%20Security%20Basics/Logging%20and%20Monitoring.md)
+- [SOC and SIEM Engineering](SOC%20and%20SIEM%20Engineering.md)
+- [Security Hotspots](../03%20SAP%20Security%20Basics/Security%20Hotspots.md)

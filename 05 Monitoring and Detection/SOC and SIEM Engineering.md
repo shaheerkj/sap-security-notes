@@ -4,11 +4,13 @@ aliases: [SOC, SIEM, detection engineering]
 ---
 # SOC and SIEM Engineering
 
-**Previous:** [[SecurityBridge]] · **Next:** [[Azure, M365 and Entra ID Attack Techniques]]
+**Previous:** [SecurityBridge](SecurityBridge.md) · **Next:** [Azure, M365 and Entra ID Attack Techniques](../06%20Related%20-%20Azure%20and%20Entra%20Security/Azure%2C%20M365%20and%20Entra%20ID%20Attack%20Techniques.md)
 
-> [!info] Context
+> [!NOTE]
+> **Context**
+>
 > General SOC/SIEM engineering reference (not SAP-specific): log collection, normalization, storage, audit policy, detection engineering, SOC operations, metrics and the 2026 SIEM market.
-> Relevance to SAP: SAP logs (Security Audit Log, BTP audit logs, SecurityBridge/ETD alerts) end up in a SIEM like any other source. The same rules apply: the evidence must be collected, normalized and detected on. See [[Logging and Monitoring]] and [[SecurityBridge]].
+> Relevance to SAP: SAP logs (Security Audit Log, BTP audit logs, SecurityBridge/ETD alerts) end up in a SIEM like any other source. The same rules apply: the evidence must be collected, normalized and detected on. See [Logging and Monitoring](../03%20SAP%20Security%20Basics/Logging%20and%20Monitoring.md) and [SecurityBridge](SecurityBridge.md).
 
 ## Contents
 - Module 1: Collection (syslog, Windows Event Forwarding, Azure AMA/DCR)
@@ -465,6 +467,6 @@ The center of gravity in SOC engineering has moved away from the SIEM query box 
 Two tensions will define 2027. First, lakes with per-byte-scanned billing reward summarization, while threat hunting rewards broad, unplanned queries. Teams that don't build data-warehouse cost discipline will either overpay or quietly stop hunting. Second, LLM agents are being deployed exactly where errors are least visible, in auto-closing false positives, and published research shows attacker-controlled log fields can steer that branch. Auditing agent closures, and treating every log field as adversarial input, belong in the SOC's own detection engineering backlog, alongside the new ATT&CK v20 prompt-injection techniques.
 
 ## Related
-- [[Logging and Monitoring]]
-- [[SecurityBridge]]
-- [[Azure, M365 and Entra ID Attack Techniques]]
+- [Logging and Monitoring](../03%20SAP%20Security%20Basics/Logging%20and%20Monitoring.md)
+- [SecurityBridge](SecurityBridge.md)
+- [Azure, M365 and Entra ID Attack Techniques](../06%20Related%20-%20Azure%20and%20Entra%20Security/Azure%2C%20M365%20and%20Entra%20ID%20Attack%20Techniques.md)

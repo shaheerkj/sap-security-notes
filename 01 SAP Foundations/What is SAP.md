@@ -4,7 +4,7 @@ aliases: [SAP basics, SAP product vs system, SID]
 ---
 # What is SAP
 
-**Previous:** [[README|Start Here]] · **Next:** [[System Architecture]]
+**Previous:** [Start Here](../README.md) · **Next:** [System Architecture](System%20Architecture.md)
 
 ## 1. SAP as a company and as software
 
@@ -18,7 +18,7 @@ The main ERP product generations:
 | SAP ECC 6.0 (ERP Central Component) | 2004 onward | Oracle, DB2, SQL Server, MaxDB, HANA | Mainstream maintenance ends 2027 (optional extended maintenance to 2030) |
 | SAP S/4HANA | 2015 onward | SAP HANA only | Current product |
 
-Alongside the ERP, SAP sells cloud (SaaS) products such as SuccessFactors (HR), Ariba (procurement), Concur (travel and expense), and a platform, **SAP BTP** (Business Technology Platform), for integration, extensions and custom applications. See [[SAP BTP Basics]].
+Alongside the ERP, SAP sells cloud (SaaS) products such as SuccessFactors (HR), Ariba (procurement), Concur (travel and expense), and a platform, **SAP BTP** (Business Technology Platform), for integration, extensions and custom applications. See [SAP BTP Basics](SAP%20BTP%20Basics.md).
 
 ## 2. Product vs. system vs. instance vs. client
 
@@ -49,7 +49,9 @@ flowchart TD
 - Unique within a landscape. Several reserved values cannot be used (e.g. `SAP`, `ADD`, `ALL`, `SYS`).
 - The SID appears everywhere at OS level: `/usr/sap/<SID>/`, the OS user `<sid>adm` (e.g. `prdadm`), and the database schema.
 
-> [!warning] Security relevance
+> [!WARNING]
+> **Security relevance**
+>
 > The `<sid>adm` OS user controls the SAP kernel and profile files. Anyone with it can change security parameters, read the Security Audit Log files on disk, or stop the system. Treat it as a privileged account.
 
 ## 3. The SAP technology stack
@@ -90,9 +92,9 @@ In S/4HANA, customers and vendors are both maintained as **Business Partners** (
 | SAP GUI for HTML (WebGUI) | HTTPS | SAP GUI screens rendered in a browser |
 | Web Dynpro / BSP | HTTPS | Older web UI technologies |
 
-A **transaction code (t-code)** is a short name that starts a program, e.g. `SU01` (user maintenance). See [[Transaction Codes]].
+A **transaction code (t-code)** is a short name that starts a program, e.g. `SU01` (user maintenance). See [Transaction Codes](../03%20SAP%20Security%20Basics/Transaction%20Codes.md).
 
 ## Related
-- [[System Architecture]]
-- [[Clients, Tables and Data]]
-- [[Glossary]]
+- [System Architecture](System%20Architecture.md)
+- [Clients, Tables and Data](Clients%2C%20Tables%20and%20Data.md)
+- [Glossary](Glossary.md)

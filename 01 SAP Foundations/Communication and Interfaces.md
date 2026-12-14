@@ -4,9 +4,9 @@ aliases: [RFC, IDoc, OData, SAP Gateway, DIAG, Cloud Connector, SNC]
 ---
 # Communication and Interfaces
 
-**Previous:** [[Landscape and Transports]] · **Next:** [[Profile Parameters]]
+**Previous:** [Landscape and Transports](Landscape%20and%20Transports.md) · **Next:** [Profile Parameters](Profile%20Parameters.md)
 
-SAP systems talk to users and to other systems through a small set of protocols. Each protocol enters the system through a specific component (see [[System Architecture]]).
+SAP systems talk to users and to other systems through a small set of protocols. Each protocol enters the system through a specific component (see [System Architecture](System%20Architecture.md)).
 
 ## 1. Overview
 
@@ -32,7 +32,7 @@ flowchart LR
 
 - **DIAG** (Dynamic Information and Action Gateway) is the proprietary protocol between SAP GUI and the dispatcher.
 - It is compressed, **not encrypted**. Without SNC, user names and passwords can be extracted from network traffic.
-- Secure it with **SNC** (Secure Network Communications), which wraps DIAG in encryption and can provide SSO (Kerberos or X.509). See [[SSO and Authentication in SAP]].
+- Secure it with **SNC** (Secure Network Communications), which wraps DIAG in encryption and can provide SSO (Kerberos or X.509). See [SSO and Authentication in SAP](../04%20Identity%20and%20SSO/SSO%20and%20Authentication%20in%20SAP.md).
 
 ## 3. RFC (Remote Function Call)
 
@@ -69,7 +69,9 @@ External programs interact with the gateway in two ways:
 
 The parameter `gw/acl_mode = 1` makes the gateway deny everything that is not explicitly allowed when the ACL files are missing. Monitor with `SMGW`.
 
-> [!warning] Security relevance
+> [!WARNING]
+> **Security relevance**
+>
 > - Weak `reginfo`/`secinfo` rules are a well-known route to remote OS command execution.
 > - RFC destinations with **stored high-privilege users** let anyone who can use the destination (`S_RFC`, `SM59`) jump into the target system with those rights.
 > - Trusted RFC from a less secure system (e.g. DEV) into PRD lets a DEV admin act in PRD.
@@ -97,7 +99,9 @@ All HTTP traffic enters through the **ICM** and is executed by an **ICF service*
 
 **SAP Gateway** (also *SAP NetWeaver Gateway*) is the ABAP framework that publishes OData services. It is a software component inside the ABAP Platform.
 
-> [!important] Two different "gateways"
+> [!IMPORTANT]
+> **Two different "gateways"**
+>
 > | | RFC Gateway | SAP Gateway (OData) |
 > |---|---|---|
 > | What it is | Kernel process `gwrd` | ABAP framework for OData services |
@@ -136,7 +140,7 @@ flowchart LR
 - The Cloud Connector keeps an **allowlist** of exactly which back-end hosts, URL paths and RFC function modules BTP may call.
 - **Principal propagation** passes the cloud user's identity to the back end, where it is mapped to the matching SAP user (usually via a short-lived X.509 certificate). The back-end authorization checks then apply to the real user, not a shared technical user.
 
-See [[SAP BTP Basics]].
+See [SAP BTP Basics](SAP%20BTP%20Basics.md).
 
 ## 7. Security hotspots in communication
 
@@ -149,9 +153,9 @@ See [[SAP BTP Basics]].
 | ICF services | Only required services active in `SICF` |
 | Cloud Connector | Minimal allowlist; principal propagation instead of shared technical users |
 
-More in [[Security Hotspots]].
+More in [Security Hotspots](../03%20SAP%20Security%20Basics/Security%20Hotspots.md).
 
 ## Related
-- [[System Architecture]]
-- [[SAP BTP Basics]]
-- [[Security Hotspots]]
+- [System Architecture](System%20Architecture.md)
+- [SAP BTP Basics](SAP%20BTP%20Basics.md)
+- [Security Hotspots](../03%20SAP%20Security%20Basics/Security%20Hotspots.md)

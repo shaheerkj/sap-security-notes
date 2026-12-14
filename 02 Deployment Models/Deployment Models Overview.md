@@ -4,7 +4,7 @@ aliases: [SAP deployment models, on-premise, IaaS, private cloud, public cloud, 
 ---
 # Deployment Models Overview
 
-**Previous:** [[SAP BTP Basics]] · **Next:** [[Hybrid Landscapes, RISE and GROW]]
+**Previous:** [SAP BTP Basics](../01%20SAP%20Foundations/SAP%20BTP%20Basics.md) · **Next:** [Hybrid Landscapes, RISE and GROW](Hybrid%20Landscapes%2C%20RISE%20and%20GROW.md)
 
 A deployment model defines **where SAP runs, who operates each layer, and how much the customer can customise**. For a security consultant, the model determines **which security controls the customer owns** and which SAP or a hyperscaler owns.
 
@@ -37,7 +37,9 @@ Every deployment has three layers:
 | Users, roles, authorizations | Customer | Customer | Customer | Customer |
 | Interface security | Customer | Customer | Customer | Customer |
 
-> [!important] Shared responsibility
+> [!IMPORTANT]
+> **Shared responsibility**
+>
 > In every model, **users, authorizations, custom code and interface security remain the customer's responsibility.** What moves to SAP or the hyperscaler is infrastructure and (in RISE/Public) the technical platform.
 
 ## 3. On-premise
@@ -63,7 +65,7 @@ The same on-premise software, running on virtual machines rented from a hypersca
 
 **Security scope:** everything above the hypervisor, **plus cloud IAM**: who has admin rights on the subscription, VMs, disks, key vaults and network rules.
 
-> [!warning]
+> [!WARNING]
 > Two admin planes exist. A person with no SAP access but with Azure rights over the VM or its disk can read the HANA data files. Govern both.
 
 ## 5. Private Cloud – S/4HANA Cloud Private Edition
@@ -138,6 +140,6 @@ flowchart TD
 Main decision factors: degree of customisation, regulatory and data-residency requirements, in-house IT capability, desired pace of innovation, cost profile, and corporate structure (multinationals often use two-tier ERP).
 
 ## Related
-- [[Hybrid Landscapes, RISE and GROW]]
-- [[Entra ID Integration by Deployment Model]]
-- [[SAP BTP Basics]]
+- [Hybrid Landscapes, RISE and GROW](Hybrid%20Landscapes%2C%20RISE%20and%20GROW.md)
+- [Entra ID Integration by Deployment Model](../04%20Identity%20and%20SSO/Entra%20ID%20Integration%20by%20Deployment%20Model.md)
+- [SAP BTP Basics](../01%20SAP%20Foundations/SAP%20BTP%20Basics.md)

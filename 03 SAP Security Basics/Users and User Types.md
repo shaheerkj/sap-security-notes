@@ -4,11 +4,11 @@ aliases: [user master record, SAP user types, SU01, USTYP]
 ---
 # Users and User Types
 
-**Previous:** [[SAP Security Overview]] · **Next:** [[Standard Users]]
+**Previous:** [SAP Security Overview](SAP%20Security%20Overview.md) · **Next:** [Standard Users](Standard%20Users.md)
 
 ## 1. The user master record
 
-Every SAP user is a **user master record**, stored **per client** in database tables (see [[Clients, Tables and Data]]). It is maintained with `SU01` (single user) or `SU10` (mass maintenance).
+Every SAP user is a **user master record**, stored **per client** in database tables (see [Clients, Tables and Data](../01%20SAP%20Foundations/Clients%2C%20Tables%20and%20Data.md)). It is maintained with `SU01` (single user) or `SU10` (mass maintenance).
 
 | Tab in `SU01` | Content | Main table |
 |---|---|---|
@@ -22,7 +22,7 @@ Every SAP user is a **user master record**, stored **per client** in database ta
 | Groups | Grouping for mass maintenance and reporting | `USGRP_USER` |
 | Licence data | Licence type for measurement (`USMM`) | – |
 
-SAP users are independent of OS, database and directory accounts. SSO maps an external identity to an SAP user, but authorization is always evaluated against the SAP user master (see [[SSO and Authentication in SAP]]).
+SAP users are independent of OS, database and directory accounts. SSO maps an external identity to an SAP user, but authorization is always evaluated against the SAP user master (see [SSO and Authentication in SAP](../04%20Identity%20and%20SSO/SSO%20and%20Authentication%20in%20SAP.md)).
 
 ## 2. User types
 
@@ -36,7 +36,9 @@ Set on the Logon data tab, field `USTYP` in `USR02`.
 | **Service** | S | Yes, anonymous / shared | No expiry | Anonymous access (e.g. public web services); multiple users can log on at once |
 | **Reference** | L | No | – | Not for logon. Its authorizations are added to users that reference it |
 
-> [!warning] Security relevance
+> [!WARNING]
+> **Security relevance**
+>
 > - Technical users (B, C) should not be Dialog users. A Dialog technical user with a known password can be used interactively.
 > - **Service users** need very limited authorizations because anyone using the service runs with them.
 > - **Reference users** extend the authorizations of every user pointing to them; check what they contain.
@@ -66,7 +68,7 @@ Users that should only use SSO should have the password **deactivated**, so the 
 | CUA (Central User Administration) | One ABAP client acts as central system; users are maintained there and distributed to child systems via ALE |
 | SAP GRC Access Control | Access request workflow with SoD check before provisioning |
 | SAP Identity Management (IdM) | Legacy provisioning product, end of maintenance; customers are moving to Entra ID Governance / SAP Cloud Identity Services |
-| SAP Cloud Identity Services – IPS | Cloud provisioning to S/4HANA, BTP and SAP SaaS (see [[BTP Identity - XSUAA, IAS, IPS]]) |
+| SAP Cloud Identity Services – IPS | Cloud provisioning to S/4HANA, BTP and SAP SaaS (see [BTP Identity - XSUAA, IAS, IPS](../04%20Identity%20and%20SSO/BTP%20Identity%20-%20XSUAA%2C%20IAS%2C%20IPS.md)) |
 
 ## 6. Useful reports
 
@@ -79,6 +81,6 @@ Users that should only use SSO should have the password **deactivated**, so the 
 | `RSUSR100N` | Change documents for users |
 
 ## Related
-- [[Standard Users]]
-- [[Authorization Concept]]
-- [[Profile Parameters]]
+- [Standard Users](Standard%20Users.md)
+- [Authorization Concept](Authorization%20Concept.md)
+- [Profile Parameters](../01%20SAP%20Foundations/Profile%20Parameters.md)

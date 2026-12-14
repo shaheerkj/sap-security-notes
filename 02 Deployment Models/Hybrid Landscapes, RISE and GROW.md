@@ -4,7 +4,7 @@ aliases: [hybrid SAP, two-tier ERP, RISE with SAP, GROW with SAP, greenfield, br
 ---
 # Hybrid Landscapes, RISE and GROW
 
-**Previous:** [[Deployment Models Overview]] · **Next:** [[SAP Security Overview]]
+**Previous:** [Deployment Models Overview](Deployment%20Models%20Overview.md) · **Next:** [SAP Security Overview](../03%20SAP%20Security%20Basics/SAP%20Security%20Overview.md)
 
 ## 1. Hybrid landscapes
 
@@ -60,10 +60,12 @@ flowchart TB
 
 ### 1c. BTP as the connecting layer
 
-BTP provides integration, extensions, analytics and identity services across all of the above. See [[SAP BTP Basics]].
+BTP provides integration, extensions, analytics and identity services across all of the above. See [SAP BTP Basics](../01%20SAP%20Foundations/SAP%20BTP%20Basics.md).
 
-> [!warning] Security relevance of hybrid
-> Each additional system adds interfaces, technical users, OAuth clients and trust relationships. Identity is where hybrid complexity shows first: every system has its own way of integrating with the corporate identity provider. See [[Entra ID Integration by Deployment Model]].
+> [!WARNING]
+> **Security relevance of hybrid**
+>
+> Each additional system adds interfaces, technical users, OAuth clients and trust relationships. Identity is where hybrid complexity shows first: every system has its own way of integrating with the corporate identity provider. See [Entra ID Integration by Deployment Model](../04%20Identity%20and%20SSO/Entra%20ID%20Integration%20by%20Deployment%20Model.md).
 
 ## 2. RISE with SAP and GROW with SAP
 
@@ -89,10 +91,12 @@ Under RISE, SAP is the single contract partner and accountable party, even thoug
 
 Public Cloud is effectively greenfield-only, because it does not accept legacy custom code.
 
-> [!warning] Security relevance of brownfield
+> [!WARNING]
+> **Security relevance of brownfield**
+>
 > A brownfield conversion carries over the existing role design, user base and custom code. Old authorization problems (excessive roles, `SAP_ALL` users, insecure custom code) move into S/4HANA unless they are cleaned up during the project.
 
 ## Related
-- [[Deployment Models Overview]]
-- [[SAP BTP Basics]]
-- [[Entra ID Integration by Deployment Model]]
+- [Deployment Models Overview](Deployment%20Models%20Overview.md)
+- [SAP BTP Basics](../01%20SAP%20Foundations/SAP%20BTP%20Basics.md)
+- [Entra ID Integration by Deployment Model](../04%20Identity%20and%20SSO/Entra%20ID%20Integration%20by%20Deployment%20Model.md)

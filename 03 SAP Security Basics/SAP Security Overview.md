@@ -4,9 +4,9 @@ aliases: [SAP security areas, SAP security consultant]
 ---
 # SAP Security Overview
 
-**Previous:** [[Hybrid Landscapes, RISE and GROW]] · **Next:** [[Users and User Types]]
+**Previous:** [Hybrid Landscapes, RISE and GROW](../02%20Deployment%20Models/Hybrid%20Landscapes%2C%20RISE%20and%20GROW.md) · **Next:** [Users and User Types](Users%20and%20User%20Types.md)
 
-SAP security covers every layer of the stack described in [[System Architecture]]. This note maps the areas and links to the detail notes.
+SAP security covers every layer of the stack described in [System Architecture](../01%20SAP%20Foundations/System%20Architecture.md). This note maps the areas and links to the detail notes.
 
 ## 1. Security areas
 
@@ -39,16 +39,16 @@ flowchart TB
 
 | Area | Key question | Note |
 |---|---|---|
-| Users | Who has an account, of what type, and is it still needed? | [[Users and User Types]], [[Standard Users]] |
-| Authorizations | What can each user do? Is it least privilege? | [[Authorization Concept]] |
-| Segregation of duties | Can one person complete a fraudulent process end to end? | [[Authorization Concept]] |
-| System hardening | Are parameters, standard users and services secured? | [[Profile Parameters]], [[Security Hotspots]] |
-| Interfaces | Which systems and programs can call SAP, with which rights? | [[Communication and Interfaces]] |
-| Change control | Can anyone change production outside the transport process? | [[Landscape and Transports]] |
-| Logging and monitoring | Would an attack or misuse be recorded and noticed? | [[Logging and Monitoring]] |
-| Patching | Are SAP Security Notes applied? | [[Security Hotspots]] |
-| Identity and SSO | How do users authenticate, and is access removed when they leave? | [[SSO and Authentication in SAP]] |
-| Cloud | Who controls which layer in RISE, Public Cloud, BTP? | [[Deployment Models Overview]] |
+| Users | Who has an account, of what type, and is it still needed? | [Users and User Types](Users%20and%20User%20Types.md), [Standard Users](Standard%20Users.md) |
+| Authorizations | What can each user do? Is it least privilege? | [Authorization Concept](Authorization%20Concept.md) |
+| Segregation of duties | Can one person complete a fraudulent process end to end? | [Authorization Concept](Authorization%20Concept.md) |
+| System hardening | Are parameters, standard users and services secured? | [Profile Parameters](../01%20SAP%20Foundations/Profile%20Parameters.md), [Security Hotspots](Security%20Hotspots.md) |
+| Interfaces | Which systems and programs can call SAP, with which rights? | [Communication and Interfaces](../01%20SAP%20Foundations/Communication%20and%20Interfaces.md) |
+| Change control | Can anyone change production outside the transport process? | [Landscape and Transports](../01%20SAP%20Foundations/Landscape%20and%20Transports.md) |
+| Logging and monitoring | Would an attack or misuse be recorded and noticed? | [Logging and Monitoring](Logging%20and%20Monitoring.md) |
+| Patching | Are SAP Security Notes applied? | [Security Hotspots](Security%20Hotspots.md) |
+| Identity and SSO | How do users authenticate, and is access removed when they leave? | [SSO and Authentication in SAP](../04%20Identity%20and%20SSO/SSO%20and%20Authentication%20in%20SAP.md) |
+| Cloud | Who controls which layer in RISE, Public Cloud, BTP? | [Deployment Models Overview](../02%20Deployment%20Models/Deployment%20Models%20Overview.md) |
 
 ## 2. Typical work of an SAP security consultant
 
@@ -66,9 +66,9 @@ flowchart TB
 
 ## 3. Learning order
 
-1. [[Users and User Types]] and [[Standard Users]]
-2. [[Authorization Concept]] (the core skill)
-3. [[Transaction Codes]] (the tools you use daily)
-4. [[Security Hotspots]] (what assessments check)
-5. [[Logging and Monitoring]]
-6. [[SSO and Authentication in SAP]]
+1. [Users and User Types](Users%20and%20User%20Types.md) and [Standard Users](Standard%20Users.md)
+2. [Authorization Concept](Authorization%20Concept.md) (the core skill)
+3. [Transaction Codes](Transaction%20Codes.md) (the tools you use daily)
+4. [Security Hotspots](Security%20Hotspots.md) (what assessments check)
+5. [Logging and Monitoring](Logging%20and%20Monitoring.md)
+6. [SSO and Authentication in SAP](../04%20Identity%20and%20SSO/SSO%20and%20Authentication%20in%20SAP.md)

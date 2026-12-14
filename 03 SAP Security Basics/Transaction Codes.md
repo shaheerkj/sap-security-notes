@@ -4,7 +4,7 @@ aliases: [t-codes, SAP transactions, common transactions]
 ---
 # Transaction Codes
 
-**Previous:** [[Authorization Concept]] · **Next:** [[Security Hotspots]]
+**Previous:** [Authorization Concept](Authorization%20Concept.md) · **Next:** [Security Hotspots](Security%20Hotspots.md)
 
 A **transaction code (t-code)** starts a program. Enter it in the SAP GUI command field. Prefixes: `/n<code>` opens it in the current session, `/o<code>` in a new session.
 
@@ -146,8 +146,8 @@ In production these should normally be held only through emergency (firefighter)
 | `RZ10`, `RZ11` | Change security parameters |
 | `SM49`, `SM69` | Execute or define external OS commands |
 
-Note: holding the t-code is not enough to assess risk. The underlying authorization objects decide what the user can actually do (see [[Authorization Concept]]).
+Note: holding the t-code is not enough to assess risk. The underlying authorization objects decide what the user can actually do (see [Authorization Concept](Authorization%20Concept.md)).
 
 ## Related
-- [[Authorization Concept]]
-- [[Security Hotspots]]
+- [Authorization Concept](Authorization%20Concept.md)
+- [Security Hotspots](Security%20Hotspots.md)

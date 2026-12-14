@@ -4,7 +4,7 @@ aliases: [BTP, Business Technology Platform, subaccount, global account]
 ---
 # SAP BTP Basics
 
-**Previous:** [[Profile Parameters]] · **Next:** [[Deployment Models Overview]]
+**Previous:** [Profile Parameters](Profile%20Parameters.md) · **Next:** [Deployment Models Overview](../02%20Deployment%20Models/Deployment%20Models%20Overview.md)
 
 **SAP Business Technology Platform (BTP)** is SAP's Platform-as-a-Service. Customers use it to:
 - Build **extensions** to S/4HANA outside the ERP core ("side-by-side extensibility"), keeping the core standard ("clean core").
@@ -37,17 +37,19 @@ flowchart TB
 - A **service** (e.g. XSUAA, Destination, Connectivity, Audit Log) is enabled by an **entitlement** in the subaccount.
 - A **service instance** is created for an application; a **service binding** or **service key** gives the application credentials to use it.
 
-> [!warning] Security relevance
+> [!WARNING]
+> **Security relevance**
+>
 > Service keys contain client IDs and secrets. Anyone who obtains one can call the service with the application's rights. Treat them as credentials and rotate them.
 
 ## 3. Key services for security
 
 | Service | Role |
 |---|---|
-| **XSUAA** (Authorization and Trust Management) | OAuth 2.0 server for BTP apps; stores scopes, roles and role collections. See [[BTP Identity - XSUAA, IAS, IPS]]. |
+| **XSUAA** (Authorization and Trust Management) | OAuth 2.0 server for BTP apps; stores scopes, roles and role collections. See [BTP Identity - XSUAA, IAS, IPS](../04%20Identity%20and%20SSO/BTP%20Identity%20-%20XSUAA%2C%20IAS%2C%20IPS.md). |
 | **SAP Cloud Identity Services** (IAS, IPS) | Authentication broker and user provisioning |
 | **Destination service** | Stores connection definitions (URL, authentication) to target systems |
-| **Connectivity service** + **Cloud Connector** | Access to on-premise systems through an outbound tunnel. See [[Communication and Interfaces]]. |
+| **Connectivity service** + **Cloud Connector** | Access to on-premise systems through an outbound tunnel. See [Communication and Interfaces](Communication%20and%20Interfaces.md). |
 | **Audit Log service** | Security audit events for the subaccount and applications |
 | **Credential Store** | Secrets storage for applications |
 
@@ -65,6 +67,6 @@ Two separate layers:
 SAP's current guidance for S/4HANA: keep the ERP as close to standard as possible and build custom logic on BTP, connected via released APIs. Consequences for security: more interfaces, more OAuth clients and technical users, and identity that spans cloud and on-premise.
 
 ## Related
-- [[Communication and Interfaces]]
-- [[BTP Identity - XSUAA, IAS, IPS]]
-- [[Hybrid Landscapes, RISE and GROW]]
+- [Communication and Interfaces](Communication%20and%20Interfaces.md)
+- [BTP Identity - XSUAA, IAS, IPS](../04%20Identity%20and%20SSO/BTP%20Identity%20-%20XSUAA%2C%20IAS%2C%20IPS.md)
+- [Hybrid Landscapes, RISE and GROW](../02%20Deployment%20Models/Hybrid%20Landscapes%2C%20RISE%20and%20GROW.md)

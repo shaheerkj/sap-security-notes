@@ -4,7 +4,7 @@ aliases: [profile parameters, DEFAULT.PFL, RZ10, RZ11]
 ---
 # Profile Parameters
 
-**Previous:** [[Communication and Interfaces]] · **Next:** [[SAP BTP Basics]]
+**Previous:** [Communication and Interfaces](Communication%20and%20Interfaces.md) · **Next:** [SAP BTP Basics](SAP%20BTP%20Basics.md)
 
 **Profile parameters** are the technical settings of an SAP system. They control runtime behaviour, resource allocation and many security policies (passwords, logon, gateway, logging). They are not business configuration; business settings are done via customizing (`SPRO`).
 
@@ -57,10 +57,12 @@ A value in the instance profile overrides the default profile, which overrides t
 
 Password rules can also be set per user group with **security policies** (`SECPOL`). A security policy assigned to a user overrides the profile parameter for that user.
 
-> [!warning] Security relevance
+> [!WARNING]
+> **Security relevance**
+>
 > Profile files can be changed at OS level by `<sid>adm`, bypassing `RZ10` change logs. Changes made via `RZ10` are versioned in the database. Compare both when auditing.
 
 ## Related
-- [[System Architecture]]
-- [[Security Hotspots]]
-- [[Standard Users]]
+- [System Architecture](System%20Architecture.md)
+- [Security Hotspots](../03%20SAP%20Security%20Basics/Security%20Hotspots.md)
+- [Standard Users](../03%20SAP%20Security%20Basics/Standard%20Users.md)

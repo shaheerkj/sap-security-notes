@@ -4,7 +4,7 @@ aliases: [Entra ID SAP, Azure AD SAP, SAP federation]
 ---
 # Entra ID Integration by Deployment Model
 
-**Previous:** [[SSO and Authentication in SAP]] · **Next:** [[BTP Identity - XSUAA, IAS, IPS]]
+**Previous:** [SSO and Authentication in SAP](SSO%20and%20Authentication%20in%20SAP.md) · **Next:** [BTP Identity - XSUAA, IAS, IPS](BTP%20Identity%20-%20XSUAA%2C%20IAS%2C%20IPS.md)
 
 How an enterprise identity provider (Microsoft Entra ID, formerly Azure AD) fits into on-premise, IaaS-hosted, private cloud, public cloud and hybrid SAP landscapes.
 
@@ -12,7 +12,7 @@ How an enterprise identity provider (Microsoft Entra ID, formerly Azure AD) fits
 
 ## 1. Three identity jobs to keep separate
 
-(Also covered in [[SSO and Authentication in SAP]].)
+(Also covered in [SSO and Authentication in SAP](SSO%20and%20Authentication%20in%20SAP.md).)
 
 Identity in SAP is really three different problems. Entra covers the first two well, and SAP still owns the third.
 
@@ -283,7 +283,7 @@ flowchart TD
 - **Plan for the legacy gap.** If you rely on SAP IDM today, schedule its replacement (Entra ID Governance, IPS, IAG) as part of your move.
 
 ## Related
-- [[Deployment Models Overview]]
-- [[SSO and Authentication in SAP]]
-- [[BTP Identity - XSUAA, IAS, IPS]]
-- [[Azure, M365 and Entra ID Attack Techniques]] (attacks on the Entra side)
+- [Deployment Models Overview](../02%20Deployment%20Models/Deployment%20Models%20Overview.md)
+- [SSO and Authentication in SAP](SSO%20and%20Authentication%20in%20SAP.md)
+- [BTP Identity - XSUAA, IAS, IPS](BTP%20Identity%20-%20XSUAA%2C%20IAS%2C%20IPS.md)
+- [Azure, M365 and Entra ID Attack Techniques](../06%20Related%20-%20Azure%20and%20Entra%20Security/Azure%2C%20M365%20and%20Entra%20ID%20Attack%20Techniques.md) (attacks on the Entra side)

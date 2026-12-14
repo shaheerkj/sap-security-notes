@@ -4,10 +4,12 @@ aliases: [Entra ID pentesting, Azure pentest, M365 attacks]
 ---
 # Azure, M365 and Entra ID Attack Techniques (2025–2026)
 
-**Previous:** [[SOC and SIEM Engineering]] · **Back to:** [[README|Start Here]]
+**Previous:** [SOC and SIEM Engineering](../05%20Monitoring%20and%20Detection/SOC%20and%20SIEM%20Engineering.md) · **Back to:** [Start Here](../README.md)
 
-> [!info] Context
-> General cloud-identity security reference (not SAP-specific). Relevance to SAP: in most landscapes Entra ID is the corporate IdP in front of SAP (via IAS or SAML), and SAP on Azure runs on Azure resources. A compromised Entra identity or Azure subscription therefore leads to SAP access. See [[Entra ID Integration by Deployment Model]] and [[Deployment Models Overview]].
+> [!NOTE]
+> **Context**
+>
+> General cloud-identity security reference (not SAP-specific). Relevance to SAP: in most landscapes Entra ID is the corporate IdP in front of SAP (via IAS or SAML), and SAP on Azure runs on Azure resources. A compromised Entra identity or Azure subscription therefore leads to SAP access. See [Entra ID Integration by Deployment Model](../04%20Identity%20and%20SSO/Entra%20ID%20Integration%20by%20Deployment%20Model.md) and [Deployment Models Overview](../02%20Deployment%20Models/Deployment%20Models%20Overview.md).
 
 ## How to read this reference
 
@@ -409,5 +411,5 @@ Key research and advisories drawn on (accessed Nov 2026). Primary researchers to
 - Tooling — [Bishop Fox 2025 red-team tools](https://bishopfox.com/blog/2025-red-team-tools-cloud-identity-exploitation-evasion-developer-libraries); [Dirk-jan Mollema – Evolving ROADtools (Azure AD Graph deprecation)](https://dirkjanm.io/assets/raw/WWHF%20Evolving%20ROADtools.pdf)
 
 ## Related
-- [[Entra ID Integration by Deployment Model]]
-- [[SOC and SIEM Engineering]]
+- [Entra ID Integration by Deployment Model](../04%20Identity%20and%20SSO/Entra%20ID%20Integration%20by%20Deployment%20Model.md)
+- [SOC and SIEM Engineering](../05%20Monitoring%20and%20Detection/SOC%20and%20SIEM%20Engineering.md)

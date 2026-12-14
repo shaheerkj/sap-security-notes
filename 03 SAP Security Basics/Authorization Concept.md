@@ -4,9 +4,9 @@ aliases: [SAP authorizations, PFCG, authorization object, roles, SU24, SoD, SAP_
 ---
 # Authorization Concept
 
-**Previous:** [[Standard Users]] · **Next:** [[Transaction Codes]]
+**Previous:** [Standard Users](Standard%20Users.md) · **Next:** [Transaction Codes](Transaction%20Codes.md)
 
-The authorization concept decides **what a logged-on user may do**. It is the core subject of SAP security. Authentication (who you are) is separate; see [[SSO and Authentication in SAP]].
+The authorization concept decides **what a logged-on user may do**. It is the core subject of SAP security. Authentication (who you are) is separate; see [SSO and Authentication in SAP](../04%20Identity%20and%20SSO/SSO%20and%20Authentication%20in%20SAP.md).
 
 ## 1. Building blocks
 
@@ -120,7 +120,7 @@ These must be restricted to a very small number of people, normally via emergenc
 | `S_USER_*` with change activities | Create users, assign roles, give oneself any access |
 | `S_TABU_DIS` / `S_TABU_NAM` with `*` and change | Direct table changes, bypassing application checks |
 | `S_RFC` with `*` | Call any remote-enabled function module |
-| `S_TCODE` for `SE38`, `SA38`, `SE16N`, `SM59`, `SCC4`, `SE06`, `STMS`, `RZ10` | See [[Transaction Codes]] |
+| `S_TCODE` for `SE38`, `SA38`, `SE16N`, `SM59`, `SCC4`, `SE06`, `STMS`, `RZ10` | See [Transaction Codes](Transaction%20Codes.md) |
 | `S_BTCH_ADM = Y` | Administer all background jobs |
 | `S_ADMI_FCD` | Basis administration functions |
 
@@ -167,6 +167,6 @@ Privileged access in production is not assigned permanently. Instead:
 - [ ] Study SAP-delivered critical authorization lists and the DSAG security guideline.
 
 ## Related
-- [[Users and User Types]]
-- [[Transaction Codes]]
-- [[Security Hotspots]]
+- [Users and User Types](Users%20and%20User%20Types.md)
+- [Transaction Codes](Transaction%20Codes.md)
+- [Security Hotspots](Security%20Hotspots.md)

@@ -4,7 +4,7 @@ aliases: [SAP SSO, SNC, SAML SAP, Kerberos SAP GUI, logon tickets, X.509]
 ---
 # SSO and Authentication in SAP
 
-**Previous:** [[Logging and Monitoring]] · **Next:** [[Entra ID Integration by Deployment Model]]
+**Previous:** [Logging and Monitoring](../03%20SAP%20Security%20Basics/Logging%20and%20Monitoring.md) · **Next:** [Entra ID Integration by Deployment Model](Entra%20ID%20Integration%20by%20Deployment%20Model.md)
 
 ## 1. Three separate identity jobs
 
@@ -12,7 +12,7 @@ aliases: [SAP SSO, SNC, SAML SAP, Kerberos SAP GUI, logon tickets, X.509]
 |---|---|---|---|
 | **Authentication** | Who is this, and have they proved it (incl. MFA)? | Password, SNC (Kerberos / X.509), SAML 2.0, OIDC, client certificates | Corporate IdP (e.g. Entra ID), SAP IAS, or the SAP system |
 | **Provisioning** | Does an account exist, and is it removed when the person leaves? | SCIM, SAP IPS, CUA, GRC, IdM | Identity governance tools |
-| **Authorization** | What can they do inside SAP? | Roles, authorization objects, business roles | **Always inside SAP** ([[Authorization Concept]]) |
+| **Authorization** | What can they do inside SAP? | Roles, authorization objects, business roles | **Always inside SAP** ([Authorization Concept](../03%20SAP%20Security%20Basics/Authorization%20Concept.md)) |
 
 SSO only replaces the password step. After SSO, the external identity is **mapped to an SAP user**, and that SAP user's authorizations apply.
 
@@ -28,8 +28,8 @@ SSO only replaces the password step. After SSO, the external identity is **mappe
 | Browser | X.509 client certificate | TLS client certificate mapped to user | `STRUST`, `CERTRULE` |
 | Browser | Logon tickets (`MYSAPSSO2` cookie) | Ticket issued by one SAP system, trusted by others | `STRUSTSSO2`; legacy, replaced by SAML |
 | API (OData/REST) | **OAuth 2.0** | Client gets an access token; SAP validates it | `SOAUTH2` |
-| RFC | Password, trusted RFC, SNC | See [[Communication and Interfaces]] | `SM59`, `SMT1` |
-| BTP apps | OAuth 2.0 / JWT via XSUAA, user authenticated by IAS | See [[BTP Identity - XSUAA, IAS, IPS]] | BTP cockpit |
+| RFC | Password, trusted RFC, SNC | See [Communication and Interfaces](../01%20SAP%20Foundations/Communication%20and%20Interfaces.md) | `SM59`, `SMT1` |
+| BTP apps | OAuth 2.0 / JWT via XSUAA, user authenticated by IAS | See [BTP Identity - XSUAA, IAS, IPS](BTP%20Identity%20-%20XSUAA%2C%20IAS%2C%20IPS.md) | BTP cockpit |
 
 ## 3. SAML 2.0 flow (browser SSO)
 
@@ -70,6 +70,6 @@ Key parameters: `snc/enable`, `snc/identity/as`, `snc/gssapi_lib`, `snc/accept_i
 - Require SNC for SAP GUI (`snc/accept_insecure_gui`) once all users have SSO.
 
 ## Related
-- [[Entra ID Integration by Deployment Model]]
-- [[BTP Identity - XSUAA, IAS, IPS]]
-- [[Users and User Types]]
+- [Entra ID Integration by Deployment Model](Entra%20ID%20Integration%20by%20Deployment%20Model.md)
+- [BTP Identity - XSUAA, IAS, IPS](BTP%20Identity%20-%20XSUAA%2C%20IAS%2C%20IPS.md)
+- [Users and User Types](../03%20SAP%20Security%20Basics/Users%20and%20User%20Types.md)

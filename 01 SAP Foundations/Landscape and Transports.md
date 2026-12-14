@@ -4,7 +4,7 @@ aliases: [SAP landscape, TMS, transport request, DEV QAS PRD]
 ---
 # Landscape and Transports
 
-**Previous:** [[Clients, Tables and Data]] · **Next:** [[Communication and Interfaces]]
+**Previous:** [Clients, Tables and Data](Clients%2C%20Tables%20and%20Data.md) · **Next:** [Communication and Interfaces](Communication%20and%20Interfaces.md)
 
 ## 1. The system landscape
 
@@ -73,11 +73,13 @@ Two settings together make PRD non-changeable:
 | **System change option** (global, for repository and cross-client objects) | `SE06` | Not modifiable |
 | **Client settings** (per client) | `SCC4` | Client role "Production", no changes allowed, no cross-client changes |
 
-> [!warning] Security relevance
+> [!WARNING]
+> **Security relevance**
+>
 > - The transport process is a key **IT general control (ITGC)** in SOX and other audits: every production change must be traceable to an approved transport request.
 > - Check who can change `SE06`/`SCC4` settings in PRD, who can import transports (`S_TRANSPRT`, `S_CTS_ADMI`), and whether anyone holds developer rights (`S_DEVELOP`) in PRD.
 > - A transport request can carry malicious code or a role with `SAP_ALL`. Imports should be reviewed, not imported blindly.
-> - `TMSADM` is the technical user TMS uses for RFC between systems in the domain. See [[Standard Users]].
+> - `TMSADM` is the technical user TMS uses for RFC between systems in the domain. See [Standard Users](../03%20SAP%20Security%20Basics/Standard%20Users.md).
 
 ## 4. Landscape in different deployment models
 
@@ -86,9 +88,9 @@ Two settings together make PRD non-changeable:
 | On-premise, IaaS, Private Cloud | Customer designs it (three or more systems) |
 | S/4HANA Cloud Public Edition | Simplified, SAP-provided: typically a development/configuration tenant, a test tenant and a production tenant |
 
-See [[Deployment Models Overview]].
+See [Deployment Models Overview](../02%20Deployment%20Models/Deployment%20Models%20Overview.md).
 
 ## Related
-- [[Clients, Tables and Data]]
-- [[Security Hotspots]]
-- [[Transaction Codes]]
+- [Clients, Tables and Data](Clients%2C%20Tables%20and%20Data.md)
+- [Security Hotspots](../03%20SAP%20Security%20Basics/Security%20Hotspots.md)
+- [Transaction Codes](../03%20SAP%20Security%20Basics/Transaction%20Codes.md)

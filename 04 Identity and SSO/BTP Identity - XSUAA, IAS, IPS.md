@@ -4,7 +4,7 @@ aliases: [XSUAA, IAS, IPS, SAP Cloud Identity Services, role collections, xs-sec
 ---
 # BTP Identity – XSUAA, IAS, IPS
 
-**Previous:** [[Entra ID Integration by Deployment Model]] · **Next:** [[SecurityBridge]]
+**Previous:** [Entra ID Integration by Deployment Model](Entra%20ID%20Integration%20by%20Deployment%20Model.md) · **Next:** [SecurityBridge](../05%20Monitoring%20and%20Detection/SecurityBridge.md)
 
 ## 1. Components
 
@@ -59,7 +59,9 @@ flowchart LR
 
 At logon, XSUAA writes the user's scopes into the JWT. The application (e.g. CAP with `@requires` / `@restrict`) checks the scopes on each request.
 
-> [!warning] Security relevance
+> [!WARNING]
+> **Security relevance**
+>
 > - **Role collection mapping from IdP groups**: whoever controls group membership in Entra ID or IAS controls BTP application access.
 > - **Service keys / bindings** contain the OAuth client secret. A leaked key lets anyone obtain tokens for the application.
 > - Applications must check scopes themselves. A valid JWT alone does not mean the user is authorized.
@@ -73,9 +75,9 @@ Recommended pattern: **one IAS tenant per landscape, one trust from IAS to Entra
 - Users and groups are provisioned into IAS from Entra ID via IPS (or Entra's SCIM provisioning).
 - IAS is mandatory for S/4HANA Cloud Public Edition and provided with RISE.
 
-See [[Entra ID Integration by Deployment Model]] for the full picture per deployment model.
+See [Entra ID Integration by Deployment Model](Entra%20ID%20Integration%20by%20Deployment%20Model.md) for the full picture per deployment model.
 
 ## Related
-- [[SAP BTP Basics]]
-- [[SSO and Authentication in SAP]]
-- [[Entra ID Integration by Deployment Model]]
+- [SAP BTP Basics](../01%20SAP%20Foundations/SAP%20BTP%20Basics.md)
+- [SSO and Authentication in SAP](SSO%20and%20Authentication%20in%20SAP.md)
+- [Entra ID Integration by Deployment Model](Entra%20ID%20Integration%20by%20Deployment%20Model.md)

@@ -4,7 +4,7 @@ aliases: [default users, SAP*, DDIC, TMSADM, EARLYWATCH, SAPCPIC, default passwo
 ---
 # Standard Users
 
-**Previous:** [[Users and User Types]] · **Next:** [[Authorization Concept]]
+**Previous:** [Users and User Types](Users%20and%20User%20Types.md) · **Next:** [Authorization Concept](Authorization%20Concept.md)
 
 SAP creates five standard users itself. Each exists for a specific technical purpose, and each was delivered with a **publicly known default password**. Checking them is one of the first steps in every SAP security assessment.
 
@@ -60,6 +60,6 @@ SAP creates five standard users itself. Each exists for a specific technical pur
 - **Secure it by:** changing the password and locking it if nothing uses it. Most current systems do not need it.
 
 ## Related
-- [[Users and User Types]]
-- [[Profile Parameters]]
-- [[Security Hotspots]]
+- [Users and User Types](Users%20and%20User%20Types.md)
+- [Profile Parameters](../01%20SAP%20Foundations/Profile%20Parameters.md)
+- [Security Hotspots](Security%20Hotspots.md)

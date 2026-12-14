@@ -4,7 +4,7 @@ aliases: [SAP client, Mandant, MANDT, SAP tables, ABAP Dictionary]
 ---
 # Clients, Tables and Data
 
-**Previous:** [[System Architecture]] · **Next:** [[Landscape and Transports]]
+**Previous:** [System Architecture](System%20Architecture.md) · **Next:** [Landscape and Transports](Landscape%20and%20Transports.md)
 
 ## 1. Everything is a table
 
@@ -58,7 +58,9 @@ flowchart TB
 | Visible in | One client | All clients |
 | Examples | User master (`USR02`), roles (`AGR_*`), business data, most customizing | ABAP programs, table definitions, RFC destinations (`RFCDES`), some customizing |
 
-> [!warning] Security relevance
+> [!WARNING]
+> **Security relevance**
+>
 > - **Users and roles are per client.** A user locked in client 000 is a separate record from the same user name in client 100. Security checks must be run in every client.
 > - **Client-independent objects affect every client.** Anyone who can change a program or a cross-client table in one client changes it for all clients.
 > - Clients are a logical separation only. Anyone with direct database access, or with ABAP development rights, can read across clients.
@@ -83,7 +85,7 @@ Each client has settings that control what may be changed in it:
 | Cross-client object changes | Whether repository and cross-client customizing may be changed from this client |
 | Protection against client copy | Prevents the client from being overwritten by a client copy |
 
-In production, the client should be set to **Production** with **no changes allowed**, together with the system change option in `SE06` (see [[Landscape and Transports]]).
+In production, the client should be set to **Production** with **no changes allowed**, together with the system change option in `SE06` (see [Landscape and Transports](Landscape%20and%20Transports.md)).
 
 ### Client copy tools
 
@@ -108,10 +110,10 @@ In production, the client should be set to **Production** with **no changes allo
 | `TSTC` | Transaction codes |
 | `T000` | List of clients |
 
-> [!warning]
+> [!WARNING]
 > `USR02` contains password hashes. Read access to it must be restricted (it belongs to table authorization group `SC`, checked via `S_TABU_DIS`).
 
 ## Related
-- [[System Architecture]]
-- [[Users and User Types]]
-- [[Authorization Concept]]
+- [System Architecture](System%20Architecture.md)
+- [Users and User Types](../03%20SAP%20Security%20Basics/Users%20and%20User%20Types.md)
+- [Authorization Concept](../03%20SAP%20Security%20Basics/Authorization%20Concept.md)
